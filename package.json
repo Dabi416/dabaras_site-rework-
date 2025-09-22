@@ -1,0 +1,12 @@
+{
+  "name": "dabaras_site(rework)",
+  "version": "1.0.0",
+  "description": "https://bsit-web-programming-2024.github.io/Dabaras_site/",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
